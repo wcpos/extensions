@@ -47,7 +47,7 @@
   {
     "slug": "mercadopago-terminal-for-woocommerce",
     "name": "Mercado Pago Terminal for WooCommerce",
-    "description": "Take card payments on a Mercado Pago Point Smart (1 or 2) terminal from WooCommerce and WooCommerce POS.",
+    "description": "Take card payments on a Mercado Pago Point Smart (1 or 2) terminal from WooCommerce and WCPOS.",
     "version": "1.0.0",
     "author": "kilbot",
     "category": "payments",
@@ -276,7 +276,7 @@
   {
     "slug": "wcpos-vipps",
     "name": "WCPOS Vipps MobilePay",
-    "description": "Adds Vipps and MobilePay payment support to WooCommerce POS via QR code or push notification.",
+    "description": "Adds Vipps and MobilePay payment support to WCPOS via QR code or push notification.",
     "version": "0.5.3",
     "author": "kilbot",
     "category": "payments",
@@ -344,7 +344,7 @@
   {
     "slug": "windcave-terminal-for-woocommerce",
     "name": "Windcave Terminal for WooCommerce",
-    "description": "Take in-person card payments on a Windcave terminal using HIT from the WooCommerce POS order-pay page.",
+    "description": "Take in-person card payments on a Windcave terminal using HIT from the WCPOS order-pay page.",
     "version": "1.0.0",
     "author": "kilbot",
     "category": "payments",
