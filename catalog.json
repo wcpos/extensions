@@ -265,7 +265,7 @@
     ],
     "requires_wp": "",
     "requires_wc": "",
-    "requires_wcpos": "",
+    "requires_wcpos": "2.0.7",
     "requires_pro": true,
     "icon": "https://raw.githubusercontent.com/wcpos/extensions/refs/heads/main/icons/smart-coupons.svg",
     "homepage": "https://github.com/wcpos/wcpos-storeapps-smart-coupons",
