@@ -140,7 +140,7 @@
     "slug": "square-terminal-for-woocommerce",
     "name": "Square Terminal for WooCommerce",
     "description": "Adds Square Terminal support to WooCommerce for in-person payments.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "author": "kilbot",
     "category": "payments",
     "tags": [
@@ -153,9 +153,9 @@
     "requires_pro": true,
     "icon": "https://raw.githubusercontent.com/wcpos/extensions/refs/heads/main/icons/square.svg",
     "homepage": "https://github.com/wcpos/square-terminal-for-woocommerce",
-    "download_url": "https://github.com/wcpos/square-terminal-for-woocommerce/releases/download/v1.0.0/square-terminal-for-woocommerce.zip",
-    "latest_version": "1.0.0",
-    "released_at": "2026-11-09T12:39:54Z",
+    "download_url": "https://github.com/wcpos/square-terminal-for-woocommerce/releases/download/v1.0.1/square-terminal-for-woocommerce.zip",
+    "latest_version": "1.0.1",
+    "released_at": "2026-12-02T14:08:33Z",
     "settings_url": "admin.php?page=wc-settings&tab=checkout&section=sqtwc",
     "log_source": "square-terminal-for-woocommerce"
   },
