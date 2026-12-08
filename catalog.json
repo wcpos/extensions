@@ -195,7 +195,7 @@
     ],
     "requires_wp": "5.2",
     "requires_wc": "",
-    "requires_wcpos": "2.0.0",
+    "requires_wcpos": "2.0.9",
     "requires_pro": true,
     "icon": "https://raw.githubusercontent.com/wcpos/extensions/refs/heads/main/icons/sumup.svg",
     "homepage": "https://github.com/wcpos/sumup-terminal-for-woocommerce",
