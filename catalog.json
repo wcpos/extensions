@@ -57,7 +57,7 @@
     ],
     "requires_wp": "5.2",
     "requires_wc": "",
-    "requires_wcpos": "2.0.0",
+    "requires_wcpos": "2.0.9",
     "requires_pro": true,
     "icon": "https://raw.githubusercontent.com/wcpos/extensions/refs/heads/main/icons/mercadopago.svg",
     "homepage": "https://github.com/wcpos/mercadopago-terminal-for-woocommerce",
